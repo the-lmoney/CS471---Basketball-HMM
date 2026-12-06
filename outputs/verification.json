@@ -1,0 +1,23 @@
+{
+  "confusion_totals_and_scores": "pass",
+  "hand_calculation": {
+    "accuracy": 1.0,
+    "brier": 0.1,
+    "outcomes": [
+      0,
+      1
+    ],
+    "probabilities": [
+      0.2,
+      0.6
+    ]
+  },
+  "replay_byte_equality": {},
+  "source_exclusion_reconciliation": "pass",
+  "target_identity_and_alignment": "pass",
+  "teams": 10,
+  "training_baselines": "pass",
+  "validated_possessions": 45028,
+  "verified_forecasts": 21213,
+  "whole_game_split_isolation": "pass"
+}

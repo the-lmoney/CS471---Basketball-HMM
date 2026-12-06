@@ -126,7 +126,7 @@ def run_duration_audit(cache_dir: str | Path, output_path: str | Path,
     PBP CSV.gz files must already be cached; the command never replaces them.
     """
     cache = Path(cache_dir)
-    teams = set(COHORT if team_names is None else team_names)
+    teams = {name.casefold() for name in (COHORT if team_names is None else team_names)}
     result = {
         "duration_field": "last_event_time",
         "selection_rule": "All possessions belonging to configured cohort team names in both frozen seasons",
@@ -150,7 +150,7 @@ def run_duration_audit(cache_dir: str | Path, output_path: str | Path,
         all_possessions = []
         with gzip.open(possession_path, "rt", encoding="utf-8", newline="") as stream:
             for row in csv.DictReader(stream):
-                if row["poss_team"] not in teams:
+                if row["poss_team"].casefold() not in teams:
                     continue
                 all_possessions.append(row)
         selected_games = {row["contest_id"] for row in all_possessions}

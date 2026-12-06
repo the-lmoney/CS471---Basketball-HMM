@@ -1,0 +1,396 @@
+{
+  "comparison_convention": "Differences are HMM minus baseline. Positive accuracy is better; negative Brier is better. Both classify QUICK at p >= 0.5. Pooled scores weight possessions equally.",
+  "per_team": {
+    "Air Force": {
+      "baseline": {
+        "accuracy": 0.7357825868142929,
+        "brier": 0.1952447870488957,
+        "confusion": {
+          "fn": 525,
+          "fp": 0,
+          "tn": 1462,
+          "tp": 0
+        },
+        "n": 1987,
+        "quick_prevalence": 0.2642174131857071
+      },
+      "difference_hmm_minus_baseline": {
+        "accuracy": 0.0,
+        "brier": -0.0009965003130809613
+      },
+      "held_out_scored_games": 32,
+      "held_out_usable_games": 32,
+      "hmm": {
+        "accuracy": 0.7357825868142929,
+        "brier": 0.19424828673581473,
+        "confusion": {
+          "fn": 525,
+          "fp": 0,
+          "tn": 1462,
+          "tp": 0
+        },
+        "n": 1987,
+        "quick_prevalence": 0.2642174131857071
+      },
+      "training_games": 32,
+      "training_majority_class": 0,
+      "training_possessions": 2053,
+      "training_quick_rate": 0.2352654651729177
+    },
+    "Grand Canyon": {
+      "baseline": {
+        "accuracy": 0.6791791791791791,
+        "brier": 0.22291057014311147,
+        "confusion": {
+          "fn": 641,
+          "fp": 0,
+          "tn": 1357,
+          "tp": 0
+        },
+        "n": 1998,
+        "quick_prevalence": 0.3208208208208208
+      },
+      "difference_hmm_minus_baseline": {
+        "accuracy": 0.0,
+        "brier": -0.0019073464124549355
+      },
+      "held_out_scored_games": 32,
+      "held_out_usable_games": 32,
+      "hmm": {
+        "accuracy": 0.6791791791791791,
+        "brier": 0.22100322373065653,
+        "confusion": {
+          "fn": 641,
+          "fp": 0,
+          "tn": 1357,
+          "tp": 0
+        },
+        "n": 1998,
+        "quick_prevalence": 0.3208208208208208
+      },
+      "training_games": 34,
+      "training_majority_class": 0,
+      "training_possessions": 2441,
+      "training_quick_rate": 0.39164276935682096
+    },
+    "Hawai\u02bbi": {
+      "baseline": {
+        "accuracy": 0.6758620689655173,
+        "brier": 0.22234546758686577,
+        "confusion": {
+          "fn": 705,
+          "fp": 0,
+          "tn": 1470,
+          "tp": 0
+        },
+        "n": 2175,
+        "quick_prevalence": 0.32413793103448274
+      },
+      "difference_hmm_minus_baseline": {
+        "accuracy": 0.0,
+        "brier": -0.0008910401238140797
+      },
+      "held_out_scored_games": 33,
+      "held_out_usable_games": 33,
+      "hmm": {
+        "accuracy": 0.6758620689655173,
+        "brier": 0.2214544274630517,
+        "confusion": {
+          "fn": 705,
+          "fp": 0,
+          "tn": 1470,
+          "tp": 0
+        },
+        "n": 2175,
+        "quick_prevalence": 0.32413793103448274
+      },
+      "training_games": 31,
+      "training_majority_class": 0,
+      "training_possessions": 2038,
+      "training_quick_rate": 0.26692836113837093
+    },
+    "Nevada": {
+      "baseline": {
+        "accuracy": 0.6695690030474531,
+        "brier": 0.2226799443563547,
+        "confusion": {
+          "fn": 759,
+          "fp": 0,
+          "tn": 1538,
+          "tp": 0
+        },
+        "n": 2297,
+        "quick_prevalence": 0.3304309969525468
+      },
+      "difference_hmm_minus_baseline": {
+        "accuracy": 0.0,
+        "brier": 0.00036247270640724083
+      },
+      "held_out_scored_games": 37,
+      "held_out_usable_games": 37,
+      "hmm": {
+        "accuracy": 0.6695690030474531,
+        "brier": 0.22304241706276193,
+        "confusion": {
+          "fn": 759,
+          "fp": 0,
+          "tn": 1538,
+          "tp": 0
+        },
+        "n": 2297,
+        "quick_prevalence": 0.3304309969525468
+      },
+      "training_games": 33,
+      "training_majority_class": 0,
+      "training_possessions": 2126,
+      "training_quick_rate": 0.2925682031984948
+    },
+    "New Mexico": {
+      "baseline": {
+        "accuracy": 0.6120653540008378,
+        "brier": 0.23843422383072918,
+        "confusion": {
+          "fn": 926,
+          "fp": 0,
+          "tn": 1461,
+          "tp": 0
+        },
+        "n": 2387,
+        "quick_prevalence": 0.3879346459991621
+      },
+      "difference_hmm_minus_baseline": {
+        "accuracy": 0.0016757436112274648,
+        "brier": -0.001236964223579884
+      },
+      "held_out_scored_games": 37,
+      "held_out_usable_games": 37,
+      "hmm": {
+        "accuracy": 0.6137410976120653,
+        "brier": 0.2371972596071493,
+        "confusion": {
+          "fn": 920,
+          "fp": 2,
+          "tn": 1459,
+          "tp": 6
+        },
+        "n": 2387,
+        "quick_prevalence": 0.3879346459991621
+      },
+      "training_games": 35,
+      "training_majority_class": 0,
+      "training_possessions": 2520,
+      "training_quick_rate": 0.41944444444444445
+    },
+    "San Jos\u00e9 State": {
+      "baseline": {
+        "accuracy": 0.7448621553884712,
+        "brier": 0.19059122806232845,
+        "confusion": {
+          "fn": 509,
+          "fp": 0,
+          "tn": 1486,
+          "tp": 0
+        },
+        "n": 1995,
+        "quick_prevalence": 0.25513784461152883
+      },
+      "difference_hmm_minus_baseline": {
+        "accuracy": 0.0,
+        "brier": -0.0004121564756489615
+      },
+      "held_out_scored_games": 33,
+      "held_out_usable_games": 33,
+      "hmm": {
+        "accuracy": 0.7448621553884712,
+        "brier": 0.1901790715866795,
+        "confusion": {
+          "fn": 509,
+          "fp": 0,
+          "tn": 1486,
+          "tp": 0
+        },
+        "n": 1995,
+        "quick_prevalence": 0.25513784461152883
+      },
+      "training_games": 35,
+      "training_majority_class": 0,
+      "training_possessions": 2337,
+      "training_quick_rate": 0.2785622593068036
+    },
+    "UC Davis": {
+      "baseline": {
+        "accuracy": 0.652053530226119,
+        "brier": 0.2272367996484821,
+        "confusion": {
+          "fn": 754,
+          "fp": 0,
+          "tn": 1413,
+          "tp": 0
+        },
+        "n": 2167,
+        "quick_prevalence": 0.34794646977388094
+      },
+      "difference_hmm_minus_baseline": {
+        "accuracy": 0.0,
+        "brier": 0.0003046236820724302
+      },
+      "held_out_scored_games": 33,
+      "held_out_usable_games": 33,
+      "hmm": {
+        "accuracy": 0.652053530226119,
+        "brier": 0.22754142333055452,
+        "confusion": {
+          "fn": 754,
+          "fp": 0,
+          "tn": 1413,
+          "tp": 0
+        },
+        "n": 2167,
+        "quick_prevalence": 0.34794646977388094
+      },
+      "training_games": 32,
+      "training_majority_class": 0,
+      "training_possessions": 2179,
+      "training_quick_rate": 0.32905002294630564
+    },
+    "UNLV": {
+      "baseline": {
+        "accuracy": 0.64716081491114,
+        "brier": 0.2306113754286959,
+        "confusion": {
+          "fn": 814,
+          "fp": 0,
+          "tn": 1493,
+          "tp": 0
+        },
+        "n": 2307,
+        "quick_prevalence": 0.35283918508886
+      },
+      "difference_hmm_minus_baseline": {
+        "accuracy": 0.0,
+        "brier": -0.0009584260258269361
+      },
+      "held_out_scored_games": 35,
+      "held_out_usable_games": 35,
+      "hmm": {
+        "accuracy": 0.64716081491114,
+        "brier": 0.22965294940286896,
+        "confusion": {
+          "fn": 814,
+          "fp": 0,
+          "tn": 1493,
+          "tp": 0
+        },
+        "n": 2307,
+        "quick_prevalence": 0.35283918508886
+      },
+      "training_games": 33,
+      "training_majority_class": 0,
+      "training_possessions": 2146,
+      "training_quick_rate": 0.30521901211556385
+    },
+    "UTEP": {
+      "baseline": {
+        "accuracy": 0.7269411151641479,
+        "brier": 0.2023292194069032,
+        "confusion": {
+          "fn": 524,
+          "fp": 0,
+          "tn": 1395,
+          "tp": 0
+        },
+        "n": 1919,
+        "quick_prevalence": 0.273058884835852
+      },
+      "difference_hmm_minus_baseline": {
+        "accuracy": 0.0,
+        "brier": -0.002069774869415425
+      },
+      "held_out_scored_games": 31,
+      "held_out_usable_games": 31,
+      "hmm": {
+        "accuracy": 0.7269411151641479,
+        "brier": 0.20025944453748779,
+        "confusion": {
+          "fn": 524,
+          "fp": 0,
+          "tn": 1395,
+          "tp": 0
+        },
+        "n": 1919,
+        "quick_prevalence": 0.273058884835852
+      },
+      "training_games": 33,
+      "training_majority_class": 0,
+      "training_possessions": 2257,
+      "training_quick_rate": 0.33495790872840053
+    },
+    "Wyoming": {
+      "baseline": {
+        "accuracy": 0.7082281675921251,
+        "brier": 0.20968041449418912,
+        "confusion": {
+          "fn": 578,
+          "fp": 0,
+          "tn": 1403,
+          "tp": 0
+        },
+        "n": 1981,
+        "quick_prevalence": 0.2917718324078748
+      },
+      "difference_hmm_minus_baseline": {
+        "accuracy": 0.0,
+        "brier": -0.003282782740229917
+      },
+      "held_out_scored_games": 32,
+      "held_out_usable_games": 32,
+      "hmm": {
+        "accuracy": 0.7082281675921251,
+        "brier": 0.2063976317539592,
+        "confusion": {
+          "fn": 578,
+          "fp": 0,
+          "tn": 1403,
+          "tp": 0
+        },
+        "n": 1981,
+        "quick_prevalence": 0.2917718324078748
+      },
+      "training_games": 32,
+      "training_majority_class": 0,
+      "training_possessions": 2096,
+      "training_quick_rate": 0.2366412213740458
+    }
+  },
+  "pooled": {
+    "baseline": {
+      "accuracy": 0.6825060104652807,
+      "brier": 0.21712559225830697,
+      "confusion": {
+        "fn": 6735,
+        "fp": 0,
+        "tn": 14478,
+        "tp": 0
+      },
+      "n": 21213,
+      "quick_prevalence": 0.3174939895347193
+    },
+    "difference_hmm_minus_baseline": {
+      "accuracy": 0.00018856361665020582,
+      "brier": -0.0010699704140289257
+    },
+    "hmm": {
+      "accuracy": 0.6826945740819309,
+      "brier": 0.21605562184427804,
+      "confusion": {
+        "fn": 6729,
+        "fp": 2,
+        "tn": 14476,
+        "tp": 6
+      },
+      "n": 21213,
+      "quick_prevalence": 0.3174939895347193
+    }
+  },
+  "target": "Whether the next offensive possession lasted 1-12 seconds; no observed intended-tempo state labels exist."
+}

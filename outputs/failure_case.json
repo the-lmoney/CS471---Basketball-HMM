@@ -1,0 +1,21 @@
+{
+  "actual": 1,
+  "baseline_probability": 0.39164276935682096,
+  "context_count": 1,
+  "context_observation": "LONG",
+  "context_observations": [
+    "LONG"
+  ],
+  "context_order": 1,
+  "duration": 12,
+  "explanation": "After 1 observed possessions in this segment (LONG), the HMM assigned 0.367332 to next QUICK and predicted not QUICK. Target possession 3 lasted 12 seconds and was QUICK. The model saw only prior duration categories in this segment; it had no press, lineup, or intended-tempo label.",
+  "game_date": "2025-11-03",
+  "game_id": "6429294",
+  "hidden_fast": 0.3639353627527146,
+  "hmm_probability": 0.3673321804608687,
+  "period": 1,
+  "segment_id": "Grand Canyon:6429294:1:1",
+  "target_id": "Grand Canyon:6429294:1:3",
+  "target_order": 3,
+  "team": "Grand Canyon"
+}

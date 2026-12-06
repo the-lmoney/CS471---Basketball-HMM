@@ -226,13 +226,20 @@ def prepare_data(cache_dir="data/cache", output_dir="outputs", *, config_path=CO
     config = load_config(config_path)
     output_dir = Path(output_dir)
     audit_path = output_dir / "duration_audit.json"
-    audit = json.loads(audit_path.read_text(encoding="utf-8")) if audit_path.exists() else {}
+    if not audit_path.exists():
+        raise ValueError("Missing full PBP duration audit. Run python -m tempo_scout reproduce first, or python -m tempo_scout.duration_audit before this preparation helper.")
+    audit = json.loads(audit_path.read_text(encoding="utf-8"))
     all_rows, coverage, sources = [], {}, {}
     split_games = {}
     for split, season in (("train", config["train_season"]), ("test", config["test_season"])):
         path, source = cached_asset(cache_dir, season, config["assets"][str(season)], offline=offline)
         with gzip.open(path, "rt", encoding="utf-8", newline="") as handle:
             rows, counts = clean_rows(csv.DictReader(handle), season, split, config, audit.get("exclusions", []))
+        audited = audit.get("seasons", {}).get(str(season), {}).get("counts", {})
+        audited_rows = sum(audited.get(key, 0) for key in ("checked_possessions", "missing_pbp_possessions", "invalid_clock_or_duration"))
+        source_rows = sum(team["source_rows"] for team in counts.values())
+        if audited_rows != source_rows:
+            raise ValueError(f"Audit coverage differs for season {season}: {audited_rows} audited vs {source_rows} source rows. Check configured source aliases and rerun reproduce.")
         all_rows.extend(rows)
         coverage[split] = counts
         sources[split] = source

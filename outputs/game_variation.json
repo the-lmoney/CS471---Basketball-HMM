@@ -1,0 +1,521 @@
+{
+  "per_team": {
+    "Air Force": {
+      "baseline_accuracy": {
+        "games": 32,
+        "max": 0.8620689655172413,
+        "mean": 0.7375434936443598,
+        "min": 0.578125,
+        "sample_std": 0.07548188898851522
+      },
+      "baseline_brier": {
+        "games": 32,
+        "max": 0.27871960286338004,
+        "mean": 0.19431244134783252,
+        "min": 0.12838005560705204,
+        "sample_std": 0.03996532553848809
+      },
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 471,
+      "hmm_accuracy": {
+        "games": 32,
+        "max": 0.8620689655172413,
+        "mean": 0.7375434936443598,
+        "min": 0.578125,
+        "sample_std": 0.07548188898851522
+      },
+      "hmm_brier": {
+        "games": 32,
+        "max": 0.27754487564278474,
+        "mean": 0.1933029336882148,
+        "min": 0.12771087368970904,
+        "sample_std": 0.03955488627352596
+      },
+      "hmm_brier_game_losses": 9,
+      "hmm_brier_game_ties": 0,
+      "hmm_brier_game_wins": 23,
+      "paired_brier_difference": {
+        "games": 32,
+        "max": 0.0018991758247769441,
+        "mean": -0.0010095076596177135,
+        "min": -0.007185933061850308,
+        "sample_std": 0.0018343911752640295
+      },
+      "paired_brier_difference_95pct_game_bootstrap": [
+        -0.001670667852997832,
+        -0.00039039853713755603
+      ],
+      "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+    },
+    "Grand Canyon": {
+      "baseline_accuracy": {
+        "games": 32,
+        "max": 0.7903225806451613,
+        "mean": 0.6807702967162125,
+        "min": 0.45454545454545453,
+        "sample_std": 0.08095405652932836
+      },
+      "baseline_brier": {
+        "games": 32,
+        "max": 0.2715919467638572,
+        "mean": 0.22256575196323003,
+        "min": 0.19882418776887772,
+        "sample_std": 0.01754391474969877
+      },
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 471,
+      "hmm_accuracy": {
+        "games": 32,
+        "max": 0.7903225806451613,
+        "mean": 0.6807702967162125,
+        "min": 0.45454545454545453,
+        "sample_std": 0.08095405652932836
+      },
+      "hmm_brier": {
+        "games": 32,
+        "max": 0.273437571267688,
+        "mean": 0.22067749306829001,
+        "min": 0.19096949055719037,
+        "sample_std": 0.019346272107387614
+      },
+      "hmm_brier_game_losses": 10,
+      "hmm_brier_game_ties": 0,
+      "hmm_brier_game_wins": 22,
+      "paired_brier_difference": {
+        "games": 32,
+        "max": 0.005422912922088241,
+        "mean": -0.001888258894940006,
+        "min": -0.008384302444547465,
+        "sample_std": 0.003552941667130056
+      },
+      "paired_brier_difference_95pct_game_bootstrap": [
+        -0.003081141229044867,
+        -0.0006233544906185324
+      ],
+      "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+    },
+    "Hawai\u02bbi": {
+      "baseline_accuracy": {
+        "games": 33,
+        "max": 0.8035714285714286,
+        "mean": 0.676655302214946,
+        "min": 0.5737704918032787,
+        "sample_std": 0.05532641531701391
+      },
+      "baseline_brier": {
+        "games": 33,
+        "max": 0.2699347699932086,
+        "mean": 0.22197570723997795,
+        "min": 0.16281460810422801,
+        "sample_std": 0.025790036580551137
+      },
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 471,
+      "hmm_accuracy": {
+        "games": 33,
+        "max": 0.8035714285714286,
+        "mean": 0.676655302214946,
+        "min": 0.5737704918032787,
+        "sample_std": 0.05532641531701391
+      },
+      "hmm_brier": {
+        "games": 33,
+        "max": 0.2631491052860019,
+        "mean": 0.2210541383477697,
+        "min": 0.1622432144220633,
+        "sample_std": 0.024378275295380288
+      },
+      "hmm_brier_game_losses": 16,
+      "hmm_brier_game_ties": 0,
+      "hmm_brier_game_wins": 17,
+      "paired_brier_difference": {
+        "games": 33,
+        "max": 0.003098641860700496,
+        "mean": -0.0009215688922082565,
+        "min": -0.009434029564347246,
+        "sample_std": 0.0031935003074365954
+      },
+      "paired_brier_difference_95pct_game_bootstrap": [
+        -0.001959005410863696,
+        0.00012481268471680569
+      ],
+      "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+    },
+    "Nevada": {
+      "baseline_accuracy": {
+        "games": 37,
+        "max": 0.7868852459016393,
+        "mean": 0.671617689831519,
+        "min": 0.5230769230769231,
+        "sample_std": 0.06990068305775045
+      },
+      "baseline_brier": {
+        "games": 37,
+        "max": 0.2834541750873084,
+        "mean": 0.22183001879495015,
+        "min": 0.17400970625786352,
+        "sample_std": 0.028999248568643412
+      },
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 471,
+      "hmm_accuracy": {
+        "games": 37,
+        "max": 0.7868852459016393,
+        "mean": 0.671617689831519,
+        "min": 0.5230769230769231,
+        "sample_std": 0.06990068305775045
+      },
+      "hmm_brier": {
+        "games": 37,
+        "max": 0.2774579877401764,
+        "mean": 0.22220391733260267,
+        "min": 0.17052292428023952,
+        "sample_std": 0.02843297885236013
+      },
+      "hmm_brier_game_losses": 23,
+      "hmm_brier_game_ties": 0,
+      "hmm_brier_game_wins": 14,
+      "paired_brier_difference": {
+        "games": 37,
+        "max": 0.006646663061061847,
+        "mean": 0.0003738985376525555,
+        "min": -0.00746190409852554,
+        "sample_std": 0.003237617980763059
+      },
+      "paired_brier_difference_95pct_game_bootstrap": [
+        -0.0008098056509725168,
+        0.0014417393552861135
+      ],
+      "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+    },
+    "New Mexico": {
+      "baseline_accuracy": {
+        "games": 37,
+        "max": 0.7543859649122807,
+        "mean": 0.6141999478870215,
+        "min": 0.49295774647887325,
+        "sample_std": 0.05928044046348183
+      },
+      "baseline_brier": {
+        "games": 37,
+        "max": 0.257623782820379,
+        "mean": 0.23809031703795516,
+        "min": 0.2155047920727745,
+        "sample_std": 0.009550737630227627
+      },
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 471,
+      "hmm_accuracy": {
+        "games": 37,
+        "max": 0.7543859649122807,
+        "mean": 0.6155132962009201,
+        "min": 0.49206349206349204,
+        "sample_std": 0.057389732490579784
+      },
+      "hmm_brier": {
+        "games": 37,
+        "max": 0.25993337492215174,
+        "mean": 0.2368361632312747,
+        "min": 0.21113072971817937,
+        "sample_std": 0.010785932274931933
+      },
+      "hmm_brier_game_losses": 16,
+      "hmm_brier_game_ties": 0,
+      "hmm_brier_game_wins": 21,
+      "paired_brier_difference": {
+        "games": 37,
+        "max": 0.005090050464018864,
+        "mean": -0.0012541538066804323,
+        "min": -0.011015552045876092,
+        "sample_std": 0.003997244787229496
+      },
+      "paired_brier_difference_95pct_game_bootstrap": [
+        -0.002474078016725715,
+        4.2866639374308915e-05
+      ],
+      "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+    },
+    "San Jos\u00e9 State": {
+      "baseline_accuracy": {
+        "games": 33,
+        "max": 0.8688524590163934,
+        "mean": 0.7477079103191717,
+        "min": 0.5072463768115942,
+        "sample_std": 0.07170147807479409
+      },
+      "baseline_brier": {
+        "games": 33,
+        "max": 0.2958254303845653,
+        "mean": 0.18933091297748672,
+        "min": 0.13567896265586735,
+        "sample_std": 0.03175482661849032
+      },
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 471,
+      "hmm_accuracy": {
+        "games": 33,
+        "max": 0.8688524590163934,
+        "mean": 0.7477079103191717,
+        "min": 0.5072463768115942,
+        "sample_std": 0.07170147807479409
+      },
+      "hmm_brier": {
+        "games": 33,
+        "max": 0.277951429319082,
+        "mean": 0.18893853788387757,
+        "min": 0.1303854301152216,
+        "sample_std": 0.03149167095226248
+      },
+      "hmm_brier_game_losses": 17,
+      "hmm_brier_game_ties": 0,
+      "hmm_brier_game_wins": 16,
+      "paired_brier_difference": {
+        "games": 33,
+        "max": 0.008091141316129924,
+        "mean": -0.0003923750936091469,
+        "min": -0.017874001065483314,
+        "sample_std": 0.004427745559822345
+      },
+      "paired_brier_difference_95pct_game_bootstrap": [
+        -0.002270234587082009,
+        0.0009735914600565664
+      ],
+      "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+    },
+    "UC Davis": {
+      "baseline_accuracy": {
+        "games": 33,
+        "max": 0.7903225806451613,
+        "mean": 0.6531532712833459,
+        "min": 0.49206349206349204,
+        "sample_std": 0.07437085919284789
+      },
+      "baseline_brier": {
+        "games": 33,
+        "max": 0.2819373863539237,
+        "mean": 0.22686079823148622,
+        "min": 0.17996261765573934,
+        "sample_std": 0.025427393344961767
+      },
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 471,
+      "hmm_accuracy": {
+        "games": 33,
+        "max": 0.7903225806451613,
+        "mean": 0.6531532712833459,
+        "min": 0.49206349206349204,
+        "sample_std": 0.07437085919284789
+      },
+      "hmm_brier": {
+        "games": 33,
+        "max": 0.27198626049909874,
+        "mean": 0.2272296584989851,
+        "min": 0.1771606419987029,
+        "sample_std": 0.024576980771608328
+      },
+      "hmm_brier_game_losses": 17,
+      "hmm_brier_game_ties": 0,
+      "hmm_brier_game_wins": 16,
+      "paired_brier_difference": {
+        "games": 33,
+        "max": 0.009595193751887304,
+        "mean": 0.00036886026749889206,
+        "min": -0.010720976433419682,
+        "sample_std": 0.005356560402588139
+      },
+      "paired_brier_difference_95pct_game_bootstrap": [
+        -0.001477994263494649,
+        0.0021389233784339613
+      ],
+      "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+    },
+    "UNLV": {
+      "baseline_accuracy": {
+        "games": 35,
+        "max": 0.8166666666666667,
+        "mean": 0.6504604561591183,
+        "min": 0.46153846153846156,
+        "sample_std": 0.07500569328574895
+      },
+      "baseline_brier": {
+        "games": 35,
+        "max": 0.30292278615542434,
+        "mean": 0.22932596066480496,
+        "min": 0.16457834091442733,
+        "sample_std": 0.02921936607031041
+      },
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 471,
+      "hmm_accuracy": {
+        "games": 35,
+        "max": 0.8166666666666667,
+        "mean": 0.6504604561591183,
+        "min": 0.46153846153846156,
+        "sample_std": 0.07500569328574895
+      },
+      "hmm_brier": {
+        "games": 35,
+        "max": 0.2912006295741304,
+        "mean": 0.228513578759835,
+        "min": 0.16547515571083707,
+        "sample_std": 0.02701838380675274
+      },
+      "hmm_brier_game_losses": 17,
+      "hmm_brier_game_ties": 0,
+      "hmm_brier_game_wins": 18,
+      "paired_brier_difference": {
+        "games": 35,
+        "max": 0.005202164872012138,
+        "mean": -0.0008123819049699523,
+        "min": -0.011722156581293941,
+        "sample_std": 0.004008814596217468
+      },
+      "paired_brier_difference_95pct_game_bootstrap": [
+        -0.002355930870472495,
+        0.0003096067719078958
+      ],
+      "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+    },
+    "UTEP": {
+      "baseline_accuracy": {
+        "games": 31,
+        "max": 0.9193548387096774,
+        "mean": 0.7301884549896935,
+        "min": 0.582089552238806,
+        "sample_std": 0.06784435427756828
+      },
+      "baseline_brier": {
+        "games": 31,
+        "max": 0.2501424291452195,
+        "mean": 0.20125732389514805,
+        "min": 0.13881649276028407,
+        "sample_std": 0.022394348221882313
+      },
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 471,
+      "hmm_accuracy": {
+        "games": 31,
+        "max": 0.9193548387096774,
+        "mean": 0.7301884549896935,
+        "min": 0.582089552238806,
+        "sample_std": 0.06784435427756828
+      },
+      "hmm_brier": {
+        "games": 31,
+        "max": 0.24953675470889733,
+        "mean": 0.1991028542088926,
+        "min": 0.11894994601827029,
+        "sample_std": 0.02658550585194202
+      },
+      "hmm_brier_game_losses": 13,
+      "hmm_brier_game_ties": 0,
+      "hmm_brier_game_wins": 18,
+      "paired_brier_difference": {
+        "games": 31,
+        "max": 0.005747410180360901,
+        "mean": -0.002154469686255465,
+        "min": -0.019866546742013783,
+        "sample_std": 0.005790369524184627
+      },
+      "paired_brier_difference_95pct_game_bootstrap": [
+        -0.004227015631842148,
+        -0.00023923355627638725
+      ],
+      "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+    },
+    "Wyoming": {
+      "baseline_accuracy": {
+        "games": 32,
+        "max": 0.8727272727272727,
+        "mean": 0.713056065419361,
+        "min": 0.5079365079365079,
+        "sample_std": 0.08595174500059652
+      },
+      "baseline_brier": {
+        "games": 32,
+        "max": 0.3151775482059264,
+        "mean": 0.2071374759439657,
+        "min": 0.12303584766727937,
+        "sample_std": 0.04527229316825312
+      },
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 471,
+      "hmm_accuracy": {
+        "games": 32,
+        "max": 0.8727272727272727,
+        "mean": 0.713056065419361,
+        "min": 0.5079365079365079,
+        "sample_std": 0.08595174500059652
+      },
+      "hmm_brier": {
+        "games": 32,
+        "max": 0.27386200407751266,
+        "mean": 0.20414010698142074,
+        "min": 0.12156725676027845,
+        "sample_std": 0.03864865924863768
+      },
+      "hmm_brier_game_losses": 15,
+      "hmm_brier_game_ties": 0,
+      "hmm_brier_game_wins": 17,
+      "paired_brier_difference": {
+        "games": 32,
+        "max": 0.0129455616790434,
+        "mean": -0.0029973689625449446,
+        "min": -0.04219240003852959,
+        "sample_std": 0.012583099799459204
+      },
+      "paired_brier_difference_95pct_game_bootstrap": [
+        -0.008055954835449963,
+        0.0009016391543626753
+      ],
+      "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+    }
+  },
+  "pooled": {
+    "baseline_accuracy": {
+      "games": 289,
+      "max": 0.9193548387096774,
+      "mean": 0.6840514475116581,
+      "min": 0.45454545454545453,
+      "sample_std": 0.07734364152059205
+    },
+    "baseline_brier": {
+      "games": 289,
+      "max": 0.3151775482059264,
+      "mean": 0.2166706119121943,
+      "min": 0.12838005560705204,
+      "sample_std": 0.030245947005622012
+    },
+    "bootstrap_replicates": 1000,
+    "bootstrap_seed": 471,
+    "hmm_accuracy": {
+      "games": 289,
+      "max": 0.9193548387096774,
+      "mean": 0.6842472706526243,
+      "min": 0.45454545454545453,
+      "sample_std": 0.07688830175568596
+    },
+    "hmm_brier": {
+      "games": 289,
+      "max": 0.2912006295741304,
+      "mean": 0.21560641641375755,
+      "min": 0.11894994601827029,
+      "sample_std": 0.02957511932381557
+    },
+    "hmm_brier_game_losses": 129,
+    "hmm_brier_game_ties": 0,
+    "hmm_brier_game_wins": 160,
+    "paired_brier_difference": {
+      "games": 289,
+      "max": 0.011714878255678879,
+      "mean": -0.0010641954984367463,
+      "min": -0.04219240003852959,
+      "sample_std": 0.005408962621411848
+    },
+    "paired_brier_difference_95pct_game_bootstrap": [
+      -0.0016796416729219527,
+      -0.00048439383633374814
+    ],
+    "uncertainty_scope": "Whole-game resampling with fitted models held fixed; excludes training uncertainty. Both offenses from a game stay together."
+  }
+}

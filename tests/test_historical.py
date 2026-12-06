@@ -3,7 +3,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from tempo_scout.historical import clean_rows, duration_category, episodes, load_config, cached_asset
+from tempo_scout.historical import clean_rows, duration_category, episodes, load_config, cached_asset, prepare_data
 
 
 def raw(order, duration="10", team="Air Force", period="1", game="game1"):
@@ -71,6 +71,11 @@ class HistoricalTests(unittest.TestCase):
             Path(temp,"ncaa_mbb_possessions_2025.csv.gz").write_bytes(b"corrupt")
             with self.assertRaisesRegex(ValueError,"Checksum mismatch"):
                 cached_asset(temp,2025,{"sha256":"bad"},offline=True)
+
+    def test_preparation_cannot_bypass_clock_audit(self):
+        with tempfile.TemporaryDirectory() as temp:
+            with self.assertRaisesRegex(ValueError,"Missing full PBP duration audit"):
+                prepare_data(temp, temp, offline=True)
 
     def test_conflicting_offense_id_is_excluded(self):
         a=raw(1);a["poss_team_ncaa_team_id"]="590585"
