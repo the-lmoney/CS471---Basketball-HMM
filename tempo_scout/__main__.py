@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import sys
 from collections.abc import Sequence
 
 from .hmm import DEFAULT_MODEL, OBSERVATIONS
@@ -26,9 +27,12 @@ def parse_sequence(value: str) -> tuple[str, ...]:
 
 def main(argv: Sequence[str] | None = None) -> int:
     """Run a fresh synthetic episode and print sequential model estimates."""
+    from .historical_cli import SETUP_HELP, add_commands, reproduce, scout
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(
-        description="Air Force Opponent Tempo Intelligence Agent - CS471 checkpoint"
-    )
+        description="Air Force Opponent Tempo Intelligence Agent - CS471",
+        epilog=SETUP_HELP, formatter_class=argparse.RawDescriptionHelpFormatter)
     subparsers = parser.add_subparsers(dest="command", required=True)
     demo = subparsers.add_parser("demo", help="run a synthetic fixed-HMM scenario")
     demo.add_argument("--team", required=True, help="display-only opponent name")
@@ -36,7 +40,13 @@ def main(argv: Sequence[str] | None = None) -> int:
         "--sequence", required=True, type=parse_sequence,
         help="comma-separated QUICK, NORMAL, LONG observations",
     )
+    add_commands(subparsers)
     args = parser.parse_args(argv)
+    if args.command != "demo":
+        try:
+            return reproduce(args) if args.command == "reproduce" else scout(args)
+        except (ValueError, OSError, ArithmeticError, argparse.ArgumentTypeError) as error:
+            parser.error(str(error))
     if not args.team.strip():
         parser.error("team name must not be empty")
 
