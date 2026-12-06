@@ -8,3 +8,5 @@ htmlcov/
 .DS_Store
 Thumbs.db
 .checkpoint-local/
+data/cache/
+outputs/replay/

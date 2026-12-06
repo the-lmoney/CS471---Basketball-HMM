@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "split_frozen_date": "2026-12-06",
+  "split_rule": "Entire games in asset 2025 train; entire games in asset 2026 test. Never tune on test.",
+  "train_season": 2025,
+  "test_season": 2026,
+  "source_release": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/ncaa_mbb_possessions",
+  "field_definitions": "https://py.sportsdataverse.org/docs/mbb/reference/loaders/ncaa",
+  "assets": {
+    "2025": {"sha256": "90efda4fc045f64cffdf716cfafa635f41185bd9ff38a0b56f02969efcc6cc9d", "updated_at": "2026-08-12T03:34:18Z"},
+    "2026": {"sha256": "2b24e0d0e89299fdc5c8a9835f1f20b03691d61e85c6085cd868d30f90301ca0", "updated_at": "2026-08-12T03:12:48Z"}
+  },
+  "fit": {"seed": 471, "restarts": 3, "max_iterations": 200, "tolerance": 0.000001, "pseudocount": 0.000001},
+  "teams": [
+    {"name": "Air Force", "aliases": ["Air Force", "USAFA"], "ncaa_ids": {"2025": "590762", "2026": "609502"}},
+    {"name": "Grand Canyon", "aliases": ["Grand Canyon", "GCU"], "ncaa_ids": {"2025": "590800", "2026": "609540"}},
+    {"name": "Hawaiʻi", "aliases": ["Hawaiʻi", "Hawaii", "Hawai'i"], "ncaa_ids": {"2025": "590643", "2026": "609747"}},
+    {"name": "Nevada", "aliases": ["Nevada"], "ncaa_ids": {"2025": "590585", "2026": "609689"}},
+    {"name": "New Mexico", "aliases": ["New Mexico", "UNM"], "ncaa_ids": {"2025": "590815", "2026": "609555"}},
+    {"name": "San José State", "aliases": ["San José State", "San Jose State", "San Jose St.", "SJSU"], "ncaa_ids": {"2025": "590711", "2026": "609876"}},
+    {"name": "UC Davis", "aliases": ["UC Davis", "UCD"], "ncaa_ids": {"2025": "590586", "2026": "609690"}},
+    {"name": "UNLV", "aliases": ["UNLV"], "ncaa_ids": {"2025": "590584", "2026": "609688"}},
+    {"name": "UTEP", "aliases": ["UTEP"], "ncaa_ids": {"2025": "590755", "2026": "609495"}},
+    {"name": "Wyoming", "aliases": ["Wyoming"], "ncaa_ids": {"2025": "590789", "2026": "609529"}}
+  ]
+}
