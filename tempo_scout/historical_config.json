@@ -10,7 +10,7 @@
     "2025": {"sha256": "90efda4fc045f64cffdf716cfafa635f41185bd9ff38a0b56f02969efcc6cc9d", "updated_at": "2026-08-12T03:34:18Z"},
     "2026": {"sha256": "2b24e0d0e89299fdc5c8a9835f1f20b03691d61e85c6085cd868d30f90301ca0", "updated_at": "2026-08-12T03:12:48Z"}
   },
-  "fit": {"seed": 471, "restarts": 3, "max_iterations": 200, "tolerance": 0.000001, "pseudocount": 0.000001},
+  "fit": {"seed": 471, "restarts": 3, "max_iterations": 1000, "tolerance": 0.000001, "pseudocount": 0.000001},
   "teams": [
     {"name": "Air Force", "aliases": ["Air Force", "USAFA"], "ncaa_ids": {"2025": "590762", "2026": "609502"}},
     {"name": "Grand Canyon", "aliases": ["Grand Canyon", "GCU"], "ncaa_ids": {"2025": "590800", "2026": "609540"}},

@@ -12,7 +12,7 @@
     },
     "field_definitions": "https://py.sportsdataverse.org/docs/mbb/reference/loaders/ncaa",
     "fit": {
-      "max_iterations": 200,
+      "max_iterations": 1000,
       "pseudocount": 1e-06,
       "restarts": 3,
       "seed": 471,
@@ -136,7 +136,7 @@
     "test_season": 2026,
     "train_season": 2025
   },
-  "config_sha256": "87f1fc37591895aecb72dedc6f7e26ec89c167a155ebe1008fb4cad0d2665903",
+  "config_sha256": "225a85e86300d6082dbe1cda94cac4acb7dc1f09fba70590cc313b141e67a107",
   "coverage": {
     "test": {
       "Air Force": {
@@ -2052,7 +2052,7 @@
       }
     }
   },
-  "duration_audit_sha256": "4951a9d7eebf7b347f0a0f373356b6aa0a2ee03044226bf0ee826c885590cb63",
+  "duration_audit_sha256": "e0ac24c502ad3b5e7ff72d241e7a8f9eb454103f27a78e1a6689d3f959af2635",
   "duration_field": "last_event_time (final cumulative PBP event_length within possession)",
   "episode_rule": "team/game/period; break across excluded rows of either offense, source order gaps, conflicting duplicates, or consecutive same offense",
   "exclusion_accounting": "Counts are source rows for identified cohort offenses; opponent invalid rows also break episodes. Exact duplicates count extra rows only.",
@@ -2642,6 +2642,22 @@
       "6366861"
     ]
   },
+  "pbp_sources": [
+    {
+      "bytes": 97782453,
+      "published_at": "2026-08-12T03:23:09Z",
+      "season": 2025,
+      "sha256": "0f5e3533102681f89fe37c211d949023fb089f904bd5b3ff958d7cdad4537c1a",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2025.csv.gz"
+    },
+    {
+      "bytes": 99701928,
+      "published_at": "2026-08-12T03:01:44Z",
+      "season": 2026,
+      "sha256": "2c2b0573b7fc1d67aac720044416f9073ad6f55aee2679f44ec29b3aed742c50",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2026.csv.gz"
+    }
+  ],
   "sources": {
     "test": {
       "cache_file_timestamp_utc": "2026-12-06T23:13:21.441679+00:00",
@@ -2654,6 +2670,16 @@
       "sha256": "90efda4fc045f64cffdf716cfafa635f41185bd9ff38a0b56f02969efcc6cc9d",
       "source_updated_at": "2026-08-12T03:34:18Z",
       "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2025.csv.gz"
+    }
+  },
+  "team_id_sources": {
+    "2025": {
+      "sha256": "43f11f7960e1c9c92e353a7857e776f8ff05a0570b849097e0e45503c2ceba05",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_ids/ncaa_mbb_team_ids_2025.csv.gz"
+    },
+    "2026": {
+      "sha256": "09a39d9ba4b167f64e771f6b8d86e6944b683859ba28c0e78250f21e86983e5a",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_ids/ncaa_mbb_team_ids_2026.csv.gz"
     }
   }
 }

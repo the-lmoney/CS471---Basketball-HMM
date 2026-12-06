@@ -35,7 +35,7 @@ def load_config(path=CONFIG_PATH):
 def write_json(path, value):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, indent=2, ensure_ascii=True, sort_keys=True) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(value, indent=2, ensure_ascii=True, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
 
 
 def sha256(path):
@@ -241,10 +241,14 @@ def prepare_data(cache_dir="data/cache", output_dir="outputs", *, config_path=CO
         raise ValueError("A whole game appears in both splits; refusing leakage.")
     output_dir.mkdir(parents=True, exist_ok=True)
     with (output_dir / "possessions.csv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(all_rows[0]) if all_rows else ["team"])
+        writer = csv.DictWriter(handle, fieldnames=list(all_rows[0]) if all_rows else ["team"], lineterminator="\n")
         writer.writeheader()
         writer.writerows(all_rows)
     manifest = {"config": config, "config_sha256": sha256(config_path), "sources": sources,
+                "pbp_sources": audit.get("sources", []),
+                "team_id_sources": {
+                    "2025": {"url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_ids/ncaa_mbb_team_ids_2025.csv.gz", "sha256": "43f11f7960e1c9c92e353a7857e776f8ff05a0570b849097e0e45503c2ceba05"},
+                    "2026": {"url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_ids/ncaa_mbb_team_ids_2026.csv.gz", "sha256": "09a39d9ba4b167f64e771f6b8d86e6944b683859ba28c0e78250f21e86983e5a"}},
                 "duration_audit_sha256": sha256(audit_path) if audit_path.exists() else None,
                 "game_ids_by_split": split_games, "coverage": coverage,
                 "duration_field": "last_event_time (final cumulative PBP event_length within possession)",

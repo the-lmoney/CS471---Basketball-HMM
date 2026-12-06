@@ -246,7 +246,7 @@ def run_duration_audit(cache_dir: str | Path, output_path: str | Path,
         result["examples"].extend(examples.values())
     destination = Path(output_path)
     destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    destination.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     return result
 
 
