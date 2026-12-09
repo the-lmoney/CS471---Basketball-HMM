@@ -24,16 +24,19 @@ Verified: **30 tests passed, 0 failed**. First QUICK gives FAST = 6/7 and next Q
 
 ## Document work here
 
-**the-lmoney (HMM/CLI):** HMM: Defined FAST/CONTROLLED states and QUICK/NORMAL/LONG observations using the approved fixed probabilities; validated dimensions, ranges, and probability sums.
+**Lucas Sagar (HMM/CLI/Data Ingest/Cleaning):** HMM: Defined FAST/CONTROLLED states and QUICK/NORMAL/LONG observations using the approved fixed probabilities; validated dimensions, ranges, and probability sums.
 Filtering: Updated state beliefs after each observation, normalized them, and applied transitions only between observations.
 Forecasting: Applied one additional transition, then combined QUICK emission probabilities to predict the next possession. 
+Data Ingestion and Cleaning: Found SportsDataverse's NCAA men's basketball possession files. Selected the relevant data, ommitted incomplete or inconsistent records for all ten Mountain West Teams. 
 
-**SeniAkinola (verification/docs):** Alerts: Compared forecasts against the model-implied 0.35 reference: HIGH at ≥0.45, LOW at ≤0.25, otherwise NEAR BASELINE.
+**Seni Akinola (verification/docs/training):** Alerts: Compared forecasts against the model-implied 0.35 reference: HIGH at ≥0.45, LOW at ≤0.25, otherwise NEAR BASELINE.
 CLI: Added team/sequence arguments, readable probability tables, synthetic-data labels, final interpretations, and clear input errors.
+Trained the HMM to recognize different offensive tempos, and tested how accurately it could predict the next possession.
+Implemented the Brier scores to measure accuracy of the model. Also built the group presentation (mostly).
 
 **Challenges:** The main challenges were updating the model’s probabilities in the correct order, checking our calculations against independently calculated answers, handling invalid inputs without crashing, and making sure rounding did not cause incorrect alerts near the cutoff values.
 
- **Remaining checkpoint work and next responsibilities:** To complete our final project, we still need to move beyond the basic Hidden Markov Model (HMM) demonstration and implement it using real basketball data. This includes collecting and cleaning historical possession data for all ten Mountain West teams, training the HMM to recognize different offensive tempos, and testing how accurately it predicts the next possession. We also need to compare our predictions against each team's average pace using Brier scores to measure accuracy. Finally, we plan to create clear scouting reports that show each team's tempo patterns, predictions, and useful insights for Air Force coaches.
+
 
 ## AI assistance
 
