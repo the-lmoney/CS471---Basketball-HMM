@@ -1,26 +1,65 @@
 # Air Force Opponent Tempo Intelligence Agent
 
-CS471 core checkpoint: a fixed HMM estimates FAST/CONTROLLED opponent tempo and predicts the next QUICK possession. Categories: QUICK 1–12 seconds, NORMAL 13–22, LONG 23–60. Examples are synthetic; team names are display-only. The **MODEL-IMPLIED DEMO REFERENCE** is 0.35: forecasts at least 0.45 are HIGH QUICK-RISK, at most 0.25 are LOW QUICK-RISK, otherwise NEAR BASELINE.
+This CS471 project uses a hidden Markov model for each of ten college basketball teams to forecast whether its next offensive possession will last 1–12 seconds (QUICK). The models train on the 2024–25 season and are evaluated on 2025–26 games.
 
 ## Setup and execute
 
-Use Python **3.10+** and Git. No extra packages or data are needed. This private repository requires GitHub access. For a new checkout:
+### Run a historical scout
+
+With Git and Python 3.10 or newer installed, run the following commands in a terminal. Use `python3` if that is the name of your Python interpreter.
 
 ```bash
 git clone https://github.com/the-lmoney/CS471---Basketball-HMM.git
 cd CS471---Basketball-HMM
+python -m tempo_scout scout --list-teams
+python -m tempo_scout scout --team "UC Davis"
 ```
 
-From the project folder, run (use `python3` if that is your Python command):
+The clone includes the fitted models and scouting cards, so these commands need only the Python standard library. The UC Davis card shows the team’s usual QUICK rate, a forecast from a held-out game, and how the model scored against the team’s usual rate.
+
+To see how a forecast changes after a sequence you supply, run the fitted model on those observations.
 
 ```bash
-python -m tempo_scout demo --team "UC Davis" --sequence QUICK,NORMAL,LONG,QUICK
-python -m tempo_scout demo --team "Nevada" --sequence QUICK,QUICK,QUICK
-python -m tempo_scout demo --team "Wyoming" --sequence LONG,LONG,LONG
+python -m tempo_scout scout --team "UC Davis" --sequence QUICK,NORMAL,LONG
+```
+
+### Run the tests
+
+From the repository root, run the full test suite.
+
+```bash
 python -m unittest discover -s tests -v
 ```
 
-Verified: **30 tests passed, 0 failed**. First QUICK gives FAST = 6/7 and next QUICK = 16/35, checking conditioning and forecasting; QUICK,NORMAL gives FAST = 5/7, checking transition timing. Final next-QUICK forecasts: UC Davis **0.424662**, Nevada **0.485195**, Wyoming **0.214805**. Edit `tempo_scout/hmm.py` for the model, `scouting.py` for alerts, `__main__.py` for the CLI, and `tests/test_hmm.py` for checks.
+The original fixed-model checkpoint is available as a separate synthetic demo.
+
+```bash
+python -m tempo_scout demo --team "Nevada" --sequence QUICK,QUICK,QUICK
+```
+
+### Rebuild the historical results (optional)
+
+Use Python 3.10 to reproduce the tested environment. The first run downloads about 239 MB of possession and play-by-play data to `data/cache/`. The commands below refit all ten models, write new results to `outputs/replay/`, and compare the numerical results with those in `outputs/`.
+
+**Windows (PowerShell)**
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m tempo_scout reproduce --output-dir outputs/replay
+.\.venv\Scripts\python.exe -m scripts.verify_outputs --output-dir outputs/replay --compare outputs
+```
+
+**macOS or Linux**
+
+```bash
+python3.10 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m tempo_scout reproduce --output-dir outputs/replay
+.venv/bin/python -m scripts.verify_outputs --output-dir outputs/replay --compare outputs
+```
+
+A matching run scores 21,213 held-out forecasts. The pooled Brier scores are 0.216056 for the HMM and 0.217126 for the team-rate baseline. Once the four source files are cached, add `--offline` to the `reproduce` command to rerun without a download.
 
 ## Limitations
 
