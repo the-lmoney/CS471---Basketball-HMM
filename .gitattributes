@@ -1,0 +1,4 @@
+tempo_scout/historical_config.json text eol=lf
+outputs/*.csv text eol=lf
+outputs/*.json text eol=lf
+outputs/cards/*.md text eol=lf

@@ -1,0 +1,33 @@
+{
+  "confusion_totals_and_scores": "pass",
+  "hand_calculation": {
+    "accuracy": 1.0,
+    "brier": 0.1,
+    "outcomes": [
+      0,
+      1
+    ],
+    "probabilities": [
+      0.2,
+      0.6
+    ]
+  },
+  "replay_byte_equality": {
+    "coverage.json": true,
+    "duration_audit.json": true,
+    "failure_case.json": true,
+    "game_metrics.csv": true,
+    "game_variation.json": true,
+    "ledger.csv": true,
+    "metrics.json": true,
+    "models.json": true,
+    "possessions.csv": true
+  },
+  "source_exclusion_reconciliation": "pass",
+  "target_identity_and_alignment": "pass",
+  "teams": 10,
+  "training_baselines": "pass",
+  "validated_possessions": 45028,
+  "verified_forecasts": 21213,
+  "whole_game_split_isolation": "pass"
+}

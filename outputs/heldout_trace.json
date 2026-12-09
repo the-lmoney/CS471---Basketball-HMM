@@ -1,0 +1,12 @@
+{
+  "game_date": "2025-11-03",
+  "game_id": "6468717",
+  "periods": [
+    1,
+    2
+  ],
+  "scored_targets": 71,
+  "series": "hmm_probability, baseline_probability, actual",
+  "team": "UC Davis",
+  "x_axis": "target_order"
+}
